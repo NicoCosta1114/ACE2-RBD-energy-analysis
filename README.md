@@ -3,7 +3,7 @@
 Energy decomposition and interface analysis of the SARS-CoV-2 Spike RBD bound to the human
 ACE2 receptor (PDB [6M0J](https://www.rcsb.org/structure/6M0J)).
 
-Course project for Biophysics (UPC), 3rd year Bioinformatics.
+Course project for Biophysics (UPC), autumn 2025, 3rd year Bioinformatics.
 
 The RBD–ACE2 interaction is the first step of SARS-CoV-2 infection, which makes it a target
 for both vaccines and antivirals. This project asks two questions: **which residues actually
