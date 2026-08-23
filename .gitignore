@@ -1,0 +1,13 @@
+# FoldX is proprietary software and must not be redistributed.
+# Install it yourself under an academic licence; only its outputs are versioned here.
+foldx5_1Mac/
+foldx*/foldx_*
+rotabase.txt
+
+# NACCESS is also licensed software
+naccess*/
+
+__pycache__/
+*.pyc
+
+.DS_Store

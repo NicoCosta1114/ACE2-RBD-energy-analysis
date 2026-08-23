@@ -1,0 +1,28 @@
+number of atoms in chain A: 9523
+number of atoms in chain E: 3008
+number of atom types in vdw file: 11
+electrostatic energy A–E (kcal/mol): -2.1372688488669196
+van der waals energy A–E (kcal/mol): -85.44414195577602
+solvation term ΔG_solv^(A-B) - ΔG_solv^A - ΔG_solv^B (kcal/mol): -3.5900740000003424
+
+FULL SOLVATION COMPONENTS
+G_solv (complex): -395.39579700000087
+G_solv (A):       -302.53740100000056
+G_solv (E):       -89.26832199999997
+ΔG_solv (full):   -3.5900740000003424
+
+TOTAL interaction energy ΔG^(A-B) (kcal/mol): -91.17148480464328
+number of interface atoms in chain A: 846
+number of interface atoms in chain E: 710
+electrostatic energy interface (kcal/mol): 3.908351866406564
+van der waals energy interface (kcal/mol): -78.69560769294209
+solvation energy interface (kcal/mol): -3.590074000000005
+
+INTERFACE SOLVATION COMPONENTS
+G_solv_iface (complex): -31.673860000000015
+G_solv_iface (A):       -35.56919700000003
+G_solv_iface (E):       7.4854110000000205
+ΔG_solv (iface):        -3.590074000000005
+
+TOTAL interface ΔG (elec + vdw + solv): -78.37732982653553
+fraction of full ΔG explained by interface: 0.8596693362456223
